@@ -6,9 +6,9 @@ Docker Compose et Ansible.
 
 ## Prérequis
 - Git
-- Docker et Docker Compose
+- Docker Compose
 - Ansible
-- VMware ou équivalent
+- Virtualbox
 
 ## Comment lancer
 1. Configurer l'inventaire dans `inventory/hosts.yml`.
