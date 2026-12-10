@@ -59,3 +59,5 @@ Seule la carte du lab reçoit une IP fixe, sans passerelle, pour que la route pa
 - `ping` croisé entre VM1, VM2 et VM3 sur le réseau `192.168.50.0/24`.
 - Accès Internet par le NAT : `ping 8.8.8.8` et `sudo apt update` sur chaque VM.
 - `ansible all -m ping` : succès sur VM2 et VM3.
+- remarque ; l'interface reseau NAT a toujours tendance a s'éteindre, pour la rallumer tape : sudo nmcli device connect eth0
+
