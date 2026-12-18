@@ -1,0 +1,42 @@
+(root㉿kali)-[/home/jojo/Projets/sae-5.02-supervision-reseau]
+└─# nmap -p 22,3000,9090,9093,9100,8025 192.168.50.20 192.168.50.30
+nmap -p 1-10000 192.168.50.30
+nc -zv -w3 192.168.50.30 9090
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-12-18 16:47 +0100
+Nmap scan report for cen-roa-c0-1.priv192.univ-st-etienne.fr (192.168.50.20)
+Host is up (0.00061s latency).
+
+PORT     STATE    SERVICE
+22/tcp   open     ssh
+3000/tcp open     ppp
+8025/tcp open     ca-audit-da
+9090/tcp closed   zeus-admin
+9093/tcp open     copycat
+9100/tcp filtered jetdirect
+MAC Address: 08:00:27:94:CA:88 (Oracle VirtualBox virtual NIC)
+
+Nmap scan report for 192.168.50.30
+Host is up (0.00082s latency).
+
+PORT     STATE    SERVICE
+22/tcp   open     ssh
+3000/tcp filtered ppp
+8025/tcp filtered ca-audit-da
+9090/tcp filtered zeus-admin
+9093/tcp filtered copycat
+9100/tcp open     jetdirect
+MAC Address: 08:00:27:DF:2B:4A (Oracle VirtualBox virtual NIC)
+
+Nmap done: 2 IP addresses (2 hosts up) scanned in 2.97 seconds
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-12-18 16:47 +0100
+Nmap scan report for 192.168.50.30
+Host is up (0.00072s latency).
+Not shown: 9998 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+9100/tcp open  jetdirect
+MAC Address: 08:00:27:DF:2B:4A (Oracle VirtualBox virtual NIC)
+
+Nmap done: 1 IP address (1 host up) scanned in 28.89 seconds
+192.168.50.30: inverse host lookup failed: Unknown host
+(UNKNOWN) [192.168.50.30] 9090 (?) : Connection timed out
